@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic homepage of Sihan Liu, a Computer Science undergraduate student at Sun Yat-sen University.">
+  <title>Sihan Liu | Academic Homepage</title>
+  <style>
+    :root {
+      --ink: #202b3a;
+      --muted: #5d6877;
+      --accent: #244b70;
+      --line: #e4e8ed;
+      --paper: #ffffff;
+      --soft: #f6f8fa;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+    .page { width: min(900px, calc(100% - 44px)); margin: 0 auto; }
+    header { padding: 66px 0 36px; border-bottom: 1px solid var(--line); }
+    h1 {
+      margin: 0 0 8px;
+      color: #1d2d40;
+      font-size: clamp(2.25rem, 6vw, 3rem);
+      font-weight: 650;
+      letter-spacing: -0.045em;
+      line-height: 1.15;
+    }
+    .subtitle { margin: 0; color: var(--muted); font-size: 1.05rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 17px; margin-top: 19px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .links a { font-size: 0.95rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 24px; padding: 15px 0; }
+    nav a { color: var(--muted); font-size: 0.92rem; }
+    main { padding: 8px 0 50px; }
+    section { padding: 26px 0 12px; }
+    h2 {
+      margin: 0 0 13px;
+      color: #263d55;
+      font-size: 1.23rem;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+    }
+    p { margin: 0 0 12px; }
+    .interest-list { margin: 0; padding-left: 21px; }
+    .interest-list li { padding: 2px 0; }
+    .education {
+      padding: 16px 18px;
+      background: var(--soft);
+      border-left: 3px solid #7892aa;
+      border-radius: 3px;
+    }
+    .education strong { display: block; }
+    .note { color: var(--muted); font-size: 0.92rem; }
+    footer {
+      padding: 20px 0 34px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    @media (max-width: 600px) {
+      header { padding-top: 45px; }
+      nav { gap: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header id="top">
+      <h1>Sihan Liu</h1>
+      <p class="subtitle">Undergraduate Student · Computer Science · Sun Yat-sen University</p>
+      <div class="links" aria-label="Contact and profile links">
+        <a href="mailto:YOUR_SCHOOL_EMAIL@EXAMPLE.COM">Email</a>
+        <a href="https://github.com/phenix-726" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </header>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#research">Research Interests</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I am an undergraduate student in Computer Science at Sun Yat-sen University.
+          My academic interests include reinforcement learning and intelligent energy systems.
+        </p>
+      </section>
+
+      <section id="research">
+        <h2>Research Interests</h2>
+        <ul class="interest-list">
+          <li>Reinforcement Learning</li>
+          <li>Intelligent Energy Systems</li>
+        </ul>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <div class="education">
+          <strong>Sun Yat-sen University</strong>
+          <span>Computer Science</span>
+          <div class="note">Undergraduate Student</div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>
+          Email: <a href="mailto:YOUR_SCHOOL_EMAIL@EXAMPLE.COM">YOUR_SCHOOL_EMAIL@EXAMPLE.COM</a>
+        </p>
+        <p class="note">
+          Please replace the placeholder above with the same school email address
+          used for your OpenReview account before publishing this page.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Sihan Liu. Built with GitHub Pages.
+    </footer>
+  </div>
+</body>
+</html>
